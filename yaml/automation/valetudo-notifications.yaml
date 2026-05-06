@@ -71,6 +71,7 @@ blueprint:
             - French
             - German
             - Italian
+            - Spanish
 
 trigger_variables:
   rendered_map_sensor: !input rendered_map
@@ -138,6 +139,11 @@ variables:
       success_msg: "La pulizia è stata completata con successo alle {{ now().strftime('%-H:%M') }}."
       error_msg: "Il robot ha riscontrato un errore: {{ states( error_message_sensor ) }}"
       default_msg: "Tutto funziona regolarmente."
+    Spanish:
+      title: "Aspiradora {{vacuum_name}}"
+      success_msg: "La limpieza a finalizado con éxito a las {{ now().strftime('%-H:%M') }}."
+      error_msg: "El robot ha encontrado un error: {{ states( error_message_sensor ) }}"
+      default_msg: "Todo funciona correctamente."
   notify_channel:
     success_msg: "Valetudo Success"
     error_msg: "Valetudo Error"
